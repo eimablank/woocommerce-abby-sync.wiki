@@ -97,7 +97,7 @@ Le plugin a été pensé pour :
 
 **# Origine du projet**
 
-Le plugin a été développé par Sandrine GERMAIN, architecte, designer et développeuse web française explorant les liens entre :
+Le plugin a été développé par Sandrine GERMAIN, architecte, designer et développeuse web française explorant les liens entre:
 
 * architecture numérique ;
 * workflows ;
@@ -153,6 +153,6 @@ Outils agence
 Extensions atelier / workflows créatifs
 Support
 
-Les releases officielles, le support et les versions stables sont disponibles sur :
+Les releases officielles, le support et les versions stables sont disponibles sur:
 
 [https://sandrinegermain.com](https://sandrinegermain.com)
